@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-11-28 14:32:10 (UTC+8)",
+  "updated_at": "2026-11-29 13:51:44 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "title_en": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
-      "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "title_en": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-11-27 14:36 UTC",
-      "summary_zh": "PyTorch now lets an AI reviewer approve pull reque"
+      "published_at": "2026-11-28 16:00 UTC",
+      "summary_zh": "To address the computational, memory, and communic"
     },
     {
-      "title_zh": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "title_en": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27 15:09 UTC",
-      "summary_zh": "Hackers have reportedly breached the US Air Force'"
-    },
-    {
-      "title_zh": "US Air Force's cloud computing platform hacked",
-      "title_en": "US Air Force's cloud computing platform hacked",
-      "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "title_zh": "Show HN: I made a tiny live replica of SFO",
+      "title_en": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
       "source": "Hacker News",
-      "published_at": "2026-11-27 12:54 UTC",
-      "summary_zh": "Article URL: https://news.sky.com/story/us-air-for"
+      "published_at": "2026-11-28 20:19 UTC",
+      "summary_zh": "Hey all!For the past few weeks, I've been working "
     },
     {
-      "title_zh": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "title_en": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
-      "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-11-27 14:35 UTC",
-      "summary_zh": "Netflix developed Quasar, an internal tool that co"
+      "title_zh": "Gmail \"Send as\" ends January 2027",
+      "title_en": "Gmail \"Send as\" ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "published_at": "2026-11-28 20:07 UTC",
+      "summary_zh": "Article URL: https://emailfa.st/blog/gmail-send-as"
     },
     {
-      "title_zh": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-      "title_en": "Presentation: From Fan-Out to Fast: Sub-100ms API Design in Distributed Systems",
-      "url": "https://www.infoq.com/presentations/sub-100ms-latency-distributed-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "title_en": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "Hacker News",
+      "published_at": "2026-11-28 03:19 UTC",
+      "summary_zh": "Article URL: https://unkernel.dev Comments URL: ht"
+    },
+    {
+      "title_zh": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "title_en": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-11-27 11:00 UTC",
-      "summary_zh": "Saranya Vedagiri explains how to design resilient,"
+      "published_at": "2026-11-28 06:47 UTC",
+      "summary_zh": "Microsoft has made Azure AI Gateway generally avai"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Drupal warns of new site takeover flaw exploited in attacks",
-      "title_en": "Drupal warns of new site takeover flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27 10:10 UTC",
-      "summary_zh": "The Drupal security team says attackers are exploi"
+      "title_zh": "Audible removes download option for purchased audiobooks",
+      "title_en": "Audible removes download option for purchased audiobooks",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "published_at": "2026-11-28 11:51 UTC",
+      "summary_zh": "Article URL: https://consumerrights.wiki/w/Audible"
     },
     {
-      "title_zh": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "title_en": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "title_zh": "New Boston Scientific data breach exposes personal, medical info",
+      "title_en": "New Boston Scientific data breach exposes personal, medical info",
+      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "source": "BleepingComputer",
-      "published_at": "2026-11-27 17:06 UTC",
-      "summary_zh": "A zero-day vulnerability in the Cacti network moni"
+      "published_at": "2026-11-27 18:57 UTC",
+      "summary_zh": "Medical technology company Boston Scientific is se"
     },
     {
-      "title_zh": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "title_en": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "url": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-27 08:06 UTC",
-      "summary_zh": "​A 12-year-old critical vulnerability in the Linux"
+      "title_zh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "published_at": "2026-11-28 11:57 UTC",
+      "summary_zh": "Article URL: https://malspark.com/blog/malicious-g"
     }
   ]
 }
