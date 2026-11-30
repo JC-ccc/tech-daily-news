@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-29 13:51:44 (UTC+8)",
+  "updated_at": "2026-11-30 14:30:05 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-      "title_en": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
-      "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-11-28 16:00 UTC",
-      "summary_zh": "To address the computational, memory, and communic"
+      "title_zh": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "title_en": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source": "Hacker News",
+      "published_at": "2026-11-29 18:28 UTC",
+      "summary_zh": "Article URL: https://ailately.com/articles/chip-sm"
     },
     {
       "title_zh": "Show HN: I made a tiny live replica of SFO",
@@ -26,46 +26,46 @@
       "summary_zh": "Article URL: https://emailfa.st/blog/gmail-send-as"
     },
     {
-      "title_zh": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "title_en": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "source": "Hacker News",
-      "published_at": "2026-11-28 03:19 UTC",
-      "summary_zh": "Article URL: https://unkernel.dev Comments URL: ht"
+      "title_zh": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "title_en": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
+      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "source": "The Verge",
+      "published_at": "2026-11-29 17:17 UTC",
+      "summary_zh": "Buying a new gaming laptop is tricky right now. Nv"
     },
     {
-      "title_zh": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "title_en": "Azure AI Gateway Reaches General Availability as a Standalone Service",
-      "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-11-28 06:47 UTC",
-      "summary_zh": "Microsoft has made Azure AI Gateway generally avai"
+      "title_zh": "Claude and I found a dwarf planet candidate",
+      "title_en": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": "Hacker News",
+      "published_at": "2026-11-29 23:39 UTC",
+      "summary_zh": "https://www.scientificamerican.com/article/amateur"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Audible removes download option for purchased audiobooks",
-      "title_en": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-      "source": "Hacker News",
-      "published_at": "2026-11-28 11:51 UTC",
-      "summary_zh": "Article URL: https://consumerrights.wiki/w/Audible"
+      "title_zh": "RuneScape breached, dev says change your password ASAP",
+      "title_en": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "source": "The Verge",
+      "published_at": "2026-11-29 20:02 UTC",
+      "summary_zh": "RuneScape and Old School RuneScape went offline Sa"
     },
     {
-      "title_zh": "New Boston Scientific data breach exposes personal, medical info",
-      "title_en": "New Boston Scientific data breach exposes personal, medical info",
-      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "title_zh": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "title_en": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source": "BleepingComputer",
-      "published_at": "2026-11-27 18:57 UTC",
-      "summary_zh": "Medical technology company Boston Scientific is se"
+      "published_at": "2026-11-29 15:16 UTC",
+      "summary_zh": "New Balance Japan has announced it suffered a thir"
     },
     {
-      "title_zh": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "title_en": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "source": "Hacker News",
-      "published_at": "2026-11-28 11:57 UTC",
-      "summary_zh": "Article URL: https://malspark.com/blog/malicious-g"
+      "title_zh": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "title_en": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "source": "BleepingComputer",
+      "published_at": "2026-11-29 14:20 UTC",
+      "summary_zh": "Webz.io has launched five self-service dark web AP"
     }
   ]
 }
