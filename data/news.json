@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-11-30 14:30:05 (UTC+8)",
+  "updated_at": "2026-12-01 22:34:02 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "title_en": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "title_zh": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "title_en": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "source": "Hacker News",
-      "published_at": "2026-11-29 18:28 UTC",
-      "summary_zh": "Article URL: https://ailately.com/articles/chip-sm"
+      "published_at": "2026-11-30 12:24 UTC",
+      "summary_zh": "Article URL: https://github.com/QuixiAI/nvdriver C"
     },
     {
-      "title_zh": "Show HN: I made a tiny live replica of SFO",
-      "title_en": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "source": "Hacker News",
-      "published_at": "2026-11-28 20:19 UTC",
-      "summary_zh": "Hey all!For the past few weeks, I've been working "
+      "title_zh": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "title_en": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-11-30 14:55 UTC",
+      "summary_zh": "DoorDash introduced Decoupled Search Grounding, an"
     },
     {
-      "title_zh": "Gmail \"Send as\" ends January 2027",
-      "title_en": "Gmail \"Send as\" ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "title_zh": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "title_en": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
       "source": "Hacker News",
-      "published_at": "2026-11-28 20:07 UTC",
-      "summary_zh": "Article URL: https://emailfa.st/blog/gmail-send-as"
+      "published_at": "2026-11-30 13:15 UTC",
+      "summary_zh": "Article URL: https://www.cdn77.com/blog/debugging-"
     },
     {
-      "title_zh": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "title_en": "These early Cyber Monday gaming laptop deals offer the most GPU for the least money",
-      "url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+      "title_zh": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "title_en": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+      "url": "https://news.ycombinator.com/item?id=50697631",
+      "source": "Hacker News",
+      "published_at": "2026-11-30 09:28 UTC",
+      "summary_zh": "I'm an independent iOS developer. On September 22,"
+    },
+    {
+      "title_zh": "This car really sucks",
+      "title_en": "This car really sucks",
+      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
       "source": "The Verge",
-      "published_at": "2026-11-29 17:17 UTC",
-      "summary_zh": "Buying a new gaming laptop is tricky right now. Nv"
-    },
-    {
-      "title_zh": "Claude and I found a dwarf planet candidate",
-      "title_en": "Claude and I found a dwarf planet candidate",
-      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-      "source": "Hacker News",
-      "published_at": "2026-11-29 23:39 UTC",
-      "summary_zh": "https://www.scientificamerican.com/article/amateur"
+      "published_at": "2026-12-01 12:00 UTC",
+      "summary_zh": "Last month, Tesla unveiled its redesigned Roadster"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "RuneScape breached, dev says change your password ASAP",
-      "title_en": "RuneScape breached, dev says change your password ASAP",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "source": "The Verge",
-      "published_at": "2026-11-29 20:02 UTC",
-      "summary_zh": "RuneScape and Old School RuneScape went offline Sa"
+      "title_zh": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "title_en": "CISA orders federal agencies to patch HFS servers by Thursday",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-01 13:08 UTC",
+      "summary_zh": "The US Cybersecurity and Infrastructure Security A"
     },
     {
-      "title_zh": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "title_en": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "title_zh": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "title_en": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
       "source": "BleepingComputer",
-      "published_at": "2026-11-29 15:16 UTC",
-      "summary_zh": "New Balance Japan has announced it suffered a thir"
+      "published_at": "2026-11-30 16:20 UTC",
+      "summary_zh": "Hackers are actively exploiting a critical flaw, t"
     },
     {
-      "title_zh": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "title_en": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "url": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "title_zh": "RuneScape dev discloses breach, warns players to change passwords",
+      "title_en": "RuneScape dev discloses breach, warns players to change passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
       "source": "BleepingComputer",
-      "published_at": "2026-11-29 14:20 UTC",
-      "summary_zh": "Webz.io has launched five self-service dark web AP"
+      "published_at": "2026-11-30 10:10 UTC",
+      "summary_zh": "Jagex, the British video game developer and publis"
     }
   ]
 }
