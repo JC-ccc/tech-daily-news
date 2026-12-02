@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-01 22:34:02 (UTC+8)",
+  "updated_at": "2026-12-03 04:20:18 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "title_en": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "Hacker News",
-      "published_at": "2026-11-30 12:24 UTC",
-      "summary_zh": "Article URL: https://github.com/QuixiAI/nvdriver C"
-    },
-    {
-      "title_zh": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "title_en": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
-      "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+      "title_en": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-11-30 14:55 UTC",
-      "summary_zh": "DoorDash introduced Decoupled Search Grounding, an"
+      "published_at": "2026-12-02 09:25 UTC",
+      "summary_zh": "Cloudflare has published Kitesurf, its Rust-and-We"
     },
     {
-      "title_zh": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "title_en": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "title_zh": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "title_en": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
+      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-01 19:50 UTC",
+      "summary_zh": "AWS’s Strands team has open-sourced Strands Factor"
+    },
+    {
+      "title_zh": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+      "title_en": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+      "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-02 18:14 UTC",
+      "summary_zh": "AWS has made AWS Context generally available, a se"
+    },
+    {
+      "title_zh": "Goals don't work. Rely on your values",
+      "title_en": "Goals don't work. Rely on your values",
+      "url": "https://adam.ci/train/goals-do-not-work/",
       "source": "Hacker News",
-      "published_at": "2026-11-30 13:15 UTC",
-      "summary_zh": "Article URL: https://www.cdn77.com/blog/debugging-"
+      "published_at": "2026-12-01 11:00 UTC",
+      "summary_zh": "Article URL: https://adam.ci/train/goals-do-not-wo"
     },
     {
-      "title_zh": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "title_en": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-      "url": "https://news.ycombinator.com/item?id=50697631",
-      "source": "Hacker News",
-      "published_at": "2026-11-30 09:28 UTC",
-      "summary_zh": "I'm an independent iOS developer. On September 22,"
-    },
-    {
-      "title_zh": "This car really sucks",
-      "title_en": "This car really sucks",
-      "url": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
-      "source": "The Verge",
-      "published_at": "2026-12-01 12:00 UTC",
-      "summary_zh": "Last month, Tesla unveiled its redesigned Roadster"
+      "title_zh": "Datadog State of Java Report",
+      "title_en": "Datadog State of Java Report",
+      "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-02 16:00 UTC",
+      "summary_zh": "Datadog, a leading observability company, have rel"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "title_en": "CISA orders federal agencies to patch HFS servers by Thursday",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "title_zh": "Google upgrades Android security and scam protection features",
+      "title_en": "Google upgrades Android security and scam protection features",
+      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-01 13:08 UTC",
-      "summary_zh": "The US Cybersecurity and Infrastructure Security A"
+      "published_at": "2026-12-02 08:54 UTC",
+      "summary_zh": "Google has announced new Android security and priv"
     },
     {
-      "title_zh": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "title_en": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "title_zh": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "title_en": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
       "source": "BleepingComputer",
-      "published_at": "2026-11-30 16:20 UTC",
-      "summary_zh": "Hackers are actively exploiting a critical flaw, t"
+      "published_at": "2026-12-01 21:59 UTC",
+      "summary_zh": "A vulnerability in Docker Sandboxes, a tool for ru"
     },
     {
-      "title_zh": "RuneScape dev discloses breach, warns players to change passwords",
-      "title_en": "RuneScape dev discloses breach, warns players to change passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-11-30 10:10 UTC",
-      "summary_zh": "Jagex, the British video game developer and publis"
+      "title_zh": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+      "title_en": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+      "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-01 12:00 UTC",
+      "summary_zh": "Some of the world's largest organisations have unk"
     }
   ]
 }
