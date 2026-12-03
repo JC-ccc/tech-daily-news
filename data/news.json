@@ -1,22 +1,6 @@
 {
-  "updated_at": "2026-12-03 04:20:18 (UTC+8)",
+  "updated_at": "2026-12-04 07:57:19 (UTC+8)",
   "core_articles": [
-    {
-      "title_zh": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
-      "title_en": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-02 09:25 UTC",
-      "summary_zh": "Cloudflare has published Kitesurf, its Rust-and-We"
-    },
-    {
-      "title_zh": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
-      "title_en": "AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work",
-      "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-01 19:50 UTC",
-      "summary_zh": "AWS’s Strands team has open-sourced Strands Factor"
-    },
     {
       "title_zh": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
       "title_en": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
@@ -26,12 +10,20 @@
       "summary_zh": "AWS has made AWS Context generally available, a se"
     },
     {
-      "title_zh": "Goals don't work. Rely on your values",
-      "title_en": "Goals don't work. Rely on your values",
-      "url": "https://adam.ci/train/goals-do-not-work/",
+      "title_zh": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "title_en": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "source": "Hacker News",
-      "published_at": "2026-12-01 11:00 UTC",
-      "summary_zh": "Article URL: https://adam.ci/train/goals-do-not-wo"
+      "published_at": "2026-12-02 21:26 UTC",
+      "summary_zh": "Article URL: https://lists.zx2c4.com/pipermail/wir"
+    },
+    {
+      "title_zh": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
+      "title_en": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
+      "url": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-03 11:38 UTC",
+      "summary_zh": "Critical thinking about AI output depends on stron"
     },
     {
       "title_zh": "Datadog State of Java Report",
@@ -40,32 +32,40 @@
       "source": "InfoQ",
       "published_at": "2026-12-02 16:00 UTC",
       "summary_zh": "Datadog, a leading observability company, have rel"
+    },
+    {
+      "title_zh": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+      "title_en": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+      "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-02 14:53 UTC",
+      "summary_zh": "Uber has redesigned its ads marketplace for format"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Google upgrades Android security and scam protection features",
-      "title_en": "Google upgrades Android security and scam protection features",
-      "url": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+      "title_zh": "UK announces ransomware payment ban for public sector orgs",
+      "title_en": "UK announces ransomware payment ban for public sector orgs",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-02 08:54 UTC",
-      "summary_zh": "Google has announced new Android security and priv"
+      "published_at": "2026-12-03 11:33 UTC",
+      "summary_zh": "The United Kingdom has announced that public secto"
     },
     {
-      "title_zh": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "title_en": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "title_zh": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "title_en": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-01 21:59 UTC",
-      "summary_zh": "A vulnerability in Docker Sandboxes, a tool for ru"
+      "published_at": "2026-12-03 19:21 UTC",
+      "summary_zh": "A critical Linux kernel vulnerability dating back "
     },
     {
-      "title_zh": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
-      "title_en": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
-      "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-01 12:00 UTC",
-      "summary_zh": "Some of the world's largest organisations have unk"
+      "title_zh": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "title_en": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-03 21:04 UTC",
+      "summary_zh": "A critical remote code execution flaw in the vBull"
     }
   ]
 }
