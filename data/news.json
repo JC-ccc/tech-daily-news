@@ -1,6 +1,14 @@
 {
-  "updated_at": "2026-12-04 21:16:54 (UTC+8)",
+  "updated_at": "2026-12-05 14:16:34 (UTC+8)",
   "core_articles": [
+    {
+      "title_zh": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "published_at": "2026-12-04 13:35 UTC",
+      "summary_zh": "Article URL: https://www.reddit.com/r/googlecloud/"
+    },
     {
       "title_zh": "I quit big tech to build with AI",
       "title_en": "I quit big tech to build with AI",
@@ -8,6 +16,14 @@
       "source": "Hacker News",
       "published_at": "2026-12-04 00:55 UTC",
       "summary_zh": "Author here. I’m a career mechanical/product-desig"
+    },
+    {
+      "title_zh": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "title_en": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-05 05:42 UTC",
+      "summary_zh": "Cloudflare has introduced QuePaxa, a novel consens"
     },
     {
       "title_zh": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
@@ -18,38 +34,22 @@
       "summary_zh": "Microsoft has made Azure HorizonDB, its PostgreSQL"
     },
     {
-      "title_zh": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-      "title_en": "Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own",
-      "url": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-03 11:38 UTC",
-      "summary_zh": "Critical thinking about AI output depends on stron"
-    },
-    {
-      "title_zh": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "title_en": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "title_zh": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "title_en": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-04 08:38 UTC",
-      "summary_zh": "Woolworths Group, the largest supermarket chain in"
-    },
-    {
-      "title_zh": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "title_en": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-03 14:14 UTC",
-      "summary_zh": "Hackers in an ongoing device code phishing campaig"
+      "published_at": "2026-12-04 18:09 UTC",
+      "summary_zh": "Google has announced that Chrome will stop trustin"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "UK announces ransomware payment ban for public sector orgs",
-      "title_en": "UK announces ransomware payment ban for public sector orgs",
-      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "title_zh": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "title_en": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-03 11:33 UTC",
-      "summary_zh": "The United Kingdom has announced that public secto"
+      "published_at": "2026-12-04 19:18 UTC",
+      "summary_zh": "Hackers are targeting JetBrains TeamCity On-Premis"
     },
     {
       "title_zh": "Hackers now exploiting critical Veeam flaws patched in August",
