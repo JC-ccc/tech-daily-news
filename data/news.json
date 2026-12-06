@@ -1,21 +1,13 @@
 {
-  "updated_at": "2026-12-05 14:16:34 (UTC+8)",
+  "updated_at": "2026-12-06 14:00:37 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "title_en": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "source": "Hacker News",
-      "published_at": "2026-12-04 13:35 UTC",
-      "summary_zh": "Article URL: https://www.reddit.com/r/googlecloud/"
-    },
-    {
-      "title_zh": "I quit big tech to build with AI",
-      "title_en": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "source": "Hacker News",
-      "published_at": "2026-12-04 00:55 UTC",
-      "summary_zh": "Author here. I’m a career mechanical/product-desig"
+      "title_zh": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "title_en": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
+      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-05 12:00 UTC",
+      "summary_zh": "Recently released on GitHub, Google ABFS (Another "
     },
     {
       "title_zh": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
@@ -26,12 +18,12 @@
       "summary_zh": "Cloudflare has introduced QuePaxa, a novel consens"
     },
     {
-      "title_zh": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
-      "title_en": "Azure HorizonDB Reaches General Availability with Vector Search and AI Functions Inside PostgreSQ",
-      "url": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "title_en": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-04 08:13 UTC",
-      "summary_zh": "Microsoft has made Azure HorizonDB, its PostgreSQL"
+      "published_at": "2026-12-06 05:30 UTC",
+      "summary_zh": "At Ignite 2026 Microsoft moved Foundry Local, conf"
     },
     {
       "title_zh": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
@@ -40,6 +32,14 @@
       "source": "BleepingComputer",
       "published_at": "2026-12-04 18:09 UTC",
       "summary_zh": "Google has announced that Chrome will stop trustin"
+    },
+    {
+      "title_zh": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "published_at": "2026-12-05 19:49 UTC",
+      "summary_zh": "OpenAI and Anthropic released a joint statement sa"
     }
   ],
   "public_articles": [
@@ -52,20 +52,20 @@
       "summary_zh": "Hackers are targeting JetBrains TeamCity On-Premis"
     },
     {
-      "title_zh": "Hackers now exploiting critical Veeam flaws patched in August",
-      "title_en": "Hackers now exploiting critical Veeam flaws patched in August",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "title_zh": "Mixpanel discloses new security breach impacting customers",
+      "title_en": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-04 10:50 UTC",
-      "summary_zh": "Two critical-severity Veeam vulnerabilities patche"
+      "published_at": "2026-12-05 20:33 UTC",
+      "summary_zh": "Analytics platform Mixpanel has disclosed a new se"
     },
     {
-      "title_zh": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "title_en": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "title_zh": "G.SKILL website hacked to distribute malware in software downloads",
+      "title_en": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-03 19:21 UTC",
-      "summary_zh": "A critical Linux kernel vulnerability dating back "
+      "published_at": "2026-12-04 21:56 UTC",
+      "summary_zh": "The official website of computer accessory manufac"
     }
   ]
 }
