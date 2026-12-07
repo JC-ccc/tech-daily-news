@@ -1,21 +1,29 @@
 {
-  "updated_at": "2026-12-06 14:00:37 (UTC+8)",
+  "updated_at": "2026-12-07 14:30:51 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
-      "title_en": "Google Open-Sources ABFS to Accelerate Development in Large Git Repositories",
-      "url": "https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-05 12:00 UTC",
-      "summary_zh": "Recently released on GitHub, Google ABFS (Another "
+      "title_zh": "Making open-source models reliable research assistants for mathematicians",
+      "title_en": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "published_at": "2026-12-06 16:04 UTC",
+      "summary_zh": "Article URL: https://hy.tencent.ai/research/hymath"
     },
     {
-      "title_zh": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "title_en": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
-      "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "title_en": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-05 05:42 UTC",
-      "summary_zh": "Cloudflare has introduced QuePaxa, a novel consens"
+      "published_at": "2026-12-06 20:07 UTC",
+      "summary_zh": "The 2026 edition of AWS re:Invent took place in La"
+    },
+    {
+      "title_zh": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+      "title_en": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+      "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-06 18:10 UTC",
+      "summary_zh": "Datadog has open-sourced PG Proxy, a PostgreSQL pr"
     },
     {
       "title_zh": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
@@ -23,34 +31,18 @@
       "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
       "published_at": "2026-12-06 05:30 UTC",
-      "summary_zh": "At Ignite 2026 Microsoft moved Foundry Local, conf"
+      "summary_zh": "At Ignite 2026, Microsoft moved Foundry Local, con"
     },
     {
-      "title_zh": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "title_en": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "title_zh": "FBI urges automated defenses against AI-powered cyberattacks",
+      "title_en": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-04 18:09 UTC",
-      "summary_zh": "Google has announced that Chrome will stop trustin"
-    },
-    {
-      "title_zh": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "title_en": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "source": "The Verge",
-      "published_at": "2026-12-05 19:49 UTC",
-      "summary_zh": "OpenAI and Anthropic released a joint statement sa"
+      "published_at": "2026-12-06 17:23 UTC",
+      "summary_zh": "The FBI is warning that hackers are using artifici"
     }
   ],
   "public_articles": [
-    {
-      "title_zh": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "title_en": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-04 19:18 UTC",
-      "summary_zh": "Hackers are targeting JetBrains TeamCity On-Premis"
-    },
     {
       "title_zh": "Mixpanel discloses new security breach impacting customers",
       "title_en": "Mixpanel discloses new security breach impacting customers",
@@ -60,12 +52,20 @@
       "summary_zh": "Analytics platform Mixpanel has disclosed a new se"
     },
     {
-      "title_zh": "G.SKILL website hacked to distribute malware in software downloads",
-      "title_en": "G.SKILL website hacked to distribute malware in software downloads",
-      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "title_zh": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "title_en": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-04 21:56 UTC",
-      "summary_zh": "The official website of computer accessory manufac"
+      "published_at": "2026-12-06 21:27 UTC",
+      "summary_zh": "An open-source honeypot called ArtexPot turns the "
+    },
+    {
+      "title_zh": "Liberty Mutual investigates data breach after hackers email customers",
+      "title_en": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-06 21:01 UTC",
+      "summary_zh": "Liberty Mutual is investigating a data breach invo"
     }
   ]
 }
