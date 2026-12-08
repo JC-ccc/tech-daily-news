@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-07 14:30:51 (UTC+8)",
+  "updated_at": "2026-12-08 17:58:58 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Making open-source models reliable research assistants for mathematicians",
-      "title_en": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "title_zh": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "title_en": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
+      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-07 14:31 UTC",
+      "summary_zh": "OpenAI details ChatGPT Ads, combining a custom LLM"
+    },
+    {
+      "title_zh": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "title_en": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
+      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-08 09:14 UTC",
+      "summary_zh": "AWS has launched the API Portal in Amazon API Gate"
+    },
+    {
+      "title_zh": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "title_en": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-07 06:39 UTC",
+      "summary_zh": "Google released version 1.0 of A2UI, an open proto"
+    },
+    {
+      "title_zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "title_en": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
       "source": "Hacker News",
-      "published_at": "2026-12-06 16:04 UTC",
-      "summary_zh": "Article URL: https://hy.tencent.ai/research/hymath"
+      "published_at": "2026-12-07 21:06 UTC",
+      "summary_zh": "https://agus.red/writeups/tcp-port-hijack/ Comment"
     },
     {
-      "title_zh": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
-      "title_en": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
-      "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-06 20:07 UTC",
-      "summary_zh": "The 2026 edition of AWS re:Invent took place in La"
-    },
-    {
-      "title_zh": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
-      "title_en": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
-      "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-06 18:10 UTC",
-      "summary_zh": "Datadog has open-sourced PG Proxy, a PostgreSQL pr"
-    },
-    {
-      "title_zh": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
-      "title_en": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
-      "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-06 05:30 UTC",
-      "summary_zh": "At Ignite 2026, Microsoft moved Foundry Local, con"
-    },
-    {
-      "title_zh": "FBI urges automated defenses against AI-powered cyberattacks",
-      "title_en": "FBI urges automated defenses against AI-powered cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-06 17:23 UTC",
-      "summary_zh": "The FBI is warning that hackers are using artifici"
+      "title_zh": "Ask HN: Is learning a waste of time?",
+      "title_en": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "source": "Hacker News",
+      "published_at": "2026-12-07 17:37 UTC",
+      "summary_zh": "I spent the last 3 years or so and ~3.1k hours bui"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Mixpanel discloses new security breach impacting customers",
-      "title_en": "Mixpanel discloses new security breach impacting customers",
-      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "title_zh": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "title_en": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-05 20:33 UTC",
-      "summary_zh": "Analytics platform Mixpanel has disclosed a new se"
+      "published_at": "2026-12-07 09:34 UTC",
+      "summary_zh": "The US Cybersecurity and Infrastructure Security A"
     },
     {
-      "title_zh": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "title_en": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "title_zh": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "title_en": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-06 21:27 UTC",
-      "summary_zh": "An open-source honeypot called ArtexPot turns the "
+      "published_at": "2026-12-07 08:30 UTC",
+      "summary_zh": "On Sunday, Microsoft shared mitigations for a crit"
     },
     {
-      "title_zh": "Liberty Mutual investigates data breach after hackers email customers",
-      "title_en": "Liberty Mutual investigates data breach after hackers email customers",
-      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "title_zh": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "title_en": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-06 21:01 UTC",
-      "summary_zh": "Liberty Mutual is investigating a data breach invo"
+      "published_at": "2026-12-07 22:15 UTC",
+      "summary_zh": "Cloud computing company NHN Cloud has confirmed th"
     }
   ]
 }
