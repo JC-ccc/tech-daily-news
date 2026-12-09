@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-08 17:58:58 (UTC+8)",
+  "updated_at": "2026-12-09 17:55:35 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-      "title_en": "OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate",
-      "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "title_en": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
+      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-07 14:31 UTC",
-      "summary_zh": "OpenAI details ChatGPT Ads, combining a custom LLM"
+      "published_at": "2026-12-08 18:47 UTC",
+      "summary_zh": "Google DeepMind has open-sourced CellGemma, a biol"
+    },
+    {
+      "title_zh": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "title_en": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
+      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-08 19:00 UTC",
+      "summary_zh": "Google has enhanced its browser-based Android deve"
     },
     {
       "title_zh": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
@@ -18,54 +26,46 @@
       "summary_zh": "AWS has launched the API Portal in Amazon API Gate"
     },
     {
-      "title_zh": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
-      "title_en": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
-      "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-07 06:39 UTC",
-      "summary_zh": "Google released version 1.0 of A2UI, an open proto"
+      "title_zh": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "title_en": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-08 22:26 UTC",
+      "summary_zh": "A threat actor using an LLM-assisted attack framew"
     },
     {
-      "title_zh": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "title_en": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "title_zh": "Nano Banana 3",
+      "title_en": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
-      "published_at": "2026-12-07 21:06 UTC",
-      "summary_zh": "https://agus.red/writeups/tcp-port-hijack/ Comment"
-    },
-    {
-      "title_zh": "Ask HN: Is learning a waste of time?",
-      "title_en": "Ask HN: Is learning a waste of time?",
-      "url": "https://news.ycombinator.com/item?id=50797973",
-      "source": "Hacker News",
-      "published_at": "2026-12-07 17:37 UTC",
-      "summary_zh": "I spent the last 3 years or so and ~3.1k hours bui"
+      "published_at": "2026-12-08 17:03 UTC",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "title_en": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "title_zh": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "title_en": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-07 09:34 UTC",
-      "summary_zh": "The US Cybersecurity and Infrastructure Security A"
+      "published_at": "2026-12-09 09:00 UTC",
+      "summary_zh": "A critical vulnerability dubbed NemesIIS (CVE-2026"
     },
     {
-      "title_zh": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "title_en": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "title_zh": "Texas Workforce Commission down for days amid account hijack reports",
+      "title_en": "Texas Workforce Commission down for days amid account hijack reports",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-07 08:30 UTC",
-      "summary_zh": "On Sunday, Microsoft shared mitigations for a crit"
+      "published_at": "2026-12-08 19:34 UTC",
+      "summary_zh": "The Texas Workforce Commission (TWC) has kept its "
     },
     {
-      "title_zh": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "title_en": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "title_zh": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "title_en": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-07 22:15 UTC",
-      "summary_zh": "Cloud computing company NHN Cloud has confirmed th"
+      "published_at": "2026-12-08 19:03 UTC",
+      "summary_zh": "Today is Microsoft's December 2026 Patch Tuesday, "
     }
   ]
 }
