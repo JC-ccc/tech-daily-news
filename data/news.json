@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-09 17:55:35 (UTC+8)",
+  "updated_at": "2026-12-10 21:14:46 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
-      "title_en": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses",
-      "url": "https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-08 18:47 UTC",
-      "summary_zh": "Google DeepMind has open-sourced CellGemma, a biol"
-    },
-    {
-      "title_zh": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
-      "title_en": "Google Extends AI Studio to Support Full-Stack, Firebase-Powered Android Apps",
-      "url": "https://www.infoq.com/news/2026/12/google-ai-studio-full-stack-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-08 19:00 UTC",
-      "summary_zh": "Google has enhanced its browser-based Android deve"
-    },
-    {
-      "title_zh": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
-      "title_en": "Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints",
-      "url": "https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-08 09:14 UTC",
-      "summary_zh": "AWS has launched the API Portal in Amazon API Gate"
-    },
-    {
-      "title_zh": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "title_en": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-08 22:26 UTC",
-      "summary_zh": "A threat actor using an LLM-assisted attack framew"
-    },
-    {
-      "title_zh": "Nano Banana 3",
-      "title_en": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "title_zh": "Why are we taking AI executives seriously?",
+      "title_en": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
       "source": "Hacker News",
-      "published_at": "2026-12-08 17:03 UTC",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
+      "published_at": "2026-12-09 14:23 UTC",
+      "summary_zh": "Why when it comes to AI does it seem literally eve"
+    },
+    {
+      "title_zh": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source": "Hacker News",
+      "published_at": "2026-12-10 04:24 UTC",
+      "summary_zh": "Article URL: https://sarajacobs.house.gov/imo/medi"
+    },
+    {
+      "title_zh": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "title_en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "published_at": "2026-12-09 18:24 UTC",
+      "summary_zh": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-"
+    },
+    {
+      "title_zh": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "title_en": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "source": "Hacker News",
+      "published_at": "2026-12-09 17:39 UTC",
+      "summary_zh": "Article URL: https://www.windowslatest.com/2026/12"
+    },
+    {
+      "title_zh": "Ask HN: What are the best resources/examples for writing well?",
+      "title_en": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "published_at": "2026-12-09 10:29 UTC",
+      "summary_zh": "In this age of AI and machine-written text, it can"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "title_en": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "title_zh": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "title_en": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-09 09:00 UTC",
-      "summary_zh": "A critical vulnerability dubbed NemesIIS (CVE-2026"
+      "published_at": "2026-12-10 07:35 UTC",
+      "summary_zh": "Threat actors have begun exploiting a critical ASP"
     },
     {
-      "title_zh": "Texas Workforce Commission down for days amid account hijack reports",
-      "title_en": "Texas Workforce Commission down for days amid account hijack reports",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "title_zh": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "title_en": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-08 19:34 UTC",
-      "summary_zh": "The Texas Workforce Commission (TWC) has kept its "
+      "published_at": "2026-12-10 09:44 UTC",
+      "summary_zh": "Cisco warned customers to patch an actively exploi"
     },
     {
-      "title_zh": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "title_en": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "title_zh": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "title_en": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-08 19:03 UTC",
-      "summary_zh": "Today is Microsoft's December 2026 Patch Tuesday, "
+      "published_at": "2026-12-09 20:57 UTC",
+      "summary_zh": "Cloud infrastructure provider Latitude.sh was hit "
     }
   ]
 }
