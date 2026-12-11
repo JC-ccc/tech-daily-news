@@ -1,13 +1,37 @@
 {
-  "updated_at": "2026-12-10 21:14:46 (UTC+8)",
+  "updated_at": "2026-12-11 21:52:59 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Why are we taking AI executives seriously?",
-      "title_en": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
+      "title_zh": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "title_en": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
+      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-11 09:00 UTC",
+      "summary_zh": "FINOS CALM treats software architecture as version"
+    },
+    {
+      "title_zh": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "title_en": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-10 17:28 UTC",
+      "summary_zh": "Attackers increasingly use stolen credentials, leg"
+    },
+    {
+      "title_zh": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "title_en": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
       "source": "Hacker News",
-      "published_at": "2026-12-09 14:23 UTC",
-      "summary_zh": "Why when it comes to AI does it seem literally eve"
+      "published_at": "2026-12-11 02:39 UTC",
+      "summary_zh": "Article URL: https://twitter.com/franzbruckhoff/st"
+    },
+    {
+      "title_zh": "Gemini Transcribe 1",
+      "title_en": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Hacker News",
+      "published_at": "2026-12-10 17:17 UTC",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
     },
     {
       "title_zh": "A bill to provide for federal oversight of frontier AI [pdf]",
@@ -16,56 +40,32 @@
       "source": "Hacker News",
       "published_at": "2026-12-10 04:24 UTC",
       "summary_zh": "Article URL: https://sarajacobs.house.gov/imo/medi"
-    },
-    {
-      "title_zh": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "title_en": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "source": "Hacker News",
-      "published_at": "2026-12-09 18:24 UTC",
-      "summary_zh": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-"
-    },
-    {
-      "title_zh": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "title_en": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "source": "Hacker News",
-      "published_at": "2026-12-09 17:39 UTC",
-      "summary_zh": "Article URL: https://www.windowslatest.com/2026/12"
-    },
-    {
-      "title_zh": "Ask HN: What are the best resources/examples for writing well?",
-      "title_en": "Ask HN: What are the best resources/examples for writing well?",
-      "url": "https://news.ycombinator.com/item?id=50820868",
-      "source": "Hacker News",
-      "published_at": "2026-12-09 10:29 UTC",
-      "summary_zh": "In this age of AI and machine-written text, it can"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "title_en": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "title_zh": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "title_en": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-10 07:35 UTC",
-      "summary_zh": "Threat actors have begun exploiting a critical ASP"
+      "published_at": "2026-12-10 20:18 UTC",
+      "summary_zh": "Microsoft has released emergency out-of-band secur"
     },
     {
-      "title_zh": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "title_en": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "title_zh": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "title_en": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-10 09:44 UTC",
-      "summary_zh": "Cisco warned customers to patch an actively exploi"
+      "published_at": "2026-12-10 17:14 UTC",
+      "summary_zh": "Fortinet is warning customers that hackers are exp"
     },
     {
-      "title_zh": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "title_en": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-09 20:57 UTC",
-      "summary_zh": "Cloud infrastructure provider Latitude.sh was hit "
+      "title_zh": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
+      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
+      "source": "Ars Technica",
+      "published_at": "2026-12-10 21:02 UTC",
+      "summary_zh": "Thousands of organizations have already been hit b"
     }
   ]
 }
