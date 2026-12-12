@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11 21:52:59 (UTC+8)",
+  "updated_at": "2026-12-12 21:51:20 (UTC+8)",
   "core_articles": [
+    {
+      "title_zh": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "title_en": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-12 09:30 UTC",
+      "summary_zh": "At November KubeCon, Cloudsmith announced an AI Sk"
+    },
+    {
+      "title_zh": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "published_at": "2026-12-11 12:28 UTC",
+      "summary_zh": "See also: US govt and frontier AI labs plotting to"
+    },
     {
       "title_zh": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
       "title_en": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
@@ -10,62 +26,46 @@
       "summary_zh": "FINOS CALM treats software architecture as version"
     },
     {
-      "title_zh": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "title_en": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-10 17:28 UTC",
-      "summary_zh": "Attackers increasingly use stolen credentials, leg"
+      "title_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "title_en": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "source": "Hacker News",
+      "published_at": "2026-12-11 12:16 UTC",
+      "summary_zh": "Article URL: https://matduggan.com/whoops-we-all-r"
     },
     {
-      "title_zh": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "title_en": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "title_zh": "OpenFace – A permanent archive for open-source AI models",
+      "title_en": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
       "source": "Hacker News",
-      "published_at": "2026-12-11 02:39 UTC",
-      "summary_zh": "Article URL: https://twitter.com/franzbruckhoff/st"
-    },
-    {
-      "title_zh": "Gemini Transcribe 1",
-      "title_en": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "Hacker News",
-      "published_at": "2026-12-10 17:17 UTC",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
-    },
-    {
-      "title_zh": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "title_en": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "source": "Hacker News",
-      "published_at": "2026-12-10 04:24 UTC",
-      "summary_zh": "Article URL: https://sarajacobs.house.gov/imo/medi"
+      "published_at": "2026-12-11 08:57 UTC",
+      "summary_zh": "Article URL: https://openface.co/ Comments URL: ht"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "title_en": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "title_zh": "Unpatched critical orjson Python library flaws allow code execution",
+      "title_en": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-10 20:18 UTC",
-      "summary_zh": "Microsoft has released emergency out-of-band secur"
+      "published_at": "2026-12-11 17:48 UTC",
+      "summary_zh": "Multiple critical vulnerabilities in orjson, a pop"
     },
     {
-      "title_zh": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "title_en": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "title_zh": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "title_en": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-10 17:14 UTC",
-      "summary_zh": "Fortinet is warning customers that hackers are exp"
+      "published_at": "2026-12-11 09:34 UTC",
+      "summary_zh": "F5 Networks warned customers to patch vulnerabilit"
     },
     {
-      "title_zh": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "title_en": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "url": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-10 21:02 UTC",
-      "summary_zh": "Thousands of organizations have already been hit b"
+      "title_zh": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "title_en": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-11 20:16 UTC",
+      "summary_zh": "Irish airline Ryanair has disclosed that a data br"
     }
   ]
 }
