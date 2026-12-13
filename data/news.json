@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:51:20 (UTC+8)",
+  "updated_at": "2026-12-13 19:53:46 (UTC+8)",
   "core_articles": [
     {
       "title_zh": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
@@ -10,62 +10,62 @@
       "summary_zh": "At November KubeCon, Cloudsmith announced an AI Sk"
     },
     {
-      "title_zh": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "title_en": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
-      "published_at": "2026-12-11 12:28 UTC",
-      "summary_zh": "See also: US govt and frontier AI labs plotting to"
-    },
-    {
-      "title_zh": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-      "title_en": "Article: Architecture as Code for the Agentic AI Era: Lessons from FINOS CALM",
-      "url": "https://www.infoq.com/articles/architecture-as-code-finos-calm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "title_en": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-11 09:00 UTC",
-      "summary_zh": "FINOS CALM treats software architecture as version"
+      "published_at": "2026-12-12 07:54 UTC",
+      "summary_zh": "AWS has made Elastic Load Balancing for Envoy gene"
     },
     {
-      "title_zh": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "title_en": "Whoops We All Relied on Microsoft and Got Burned Again",
-      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-      "source": "Hacker News",
-      "published_at": "2026-12-11 12:16 UTC",
-      "summary_zh": "Article URL: https://matduggan.com/whoops-we-all-r"
+      "title_zh": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "title_en": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-12 15:16 UTC",
+      "summary_zh": "AI agents conducting security assessments of an AW"
     },
     {
-      "title_zh": "OpenFace – A permanent archive for open-source AI models",
-      "title_en": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
+      "title_zh": "The abc conjecture [pdf]",
+      "title_en": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
-      "published_at": "2026-12-11 08:57 UTC",
-      "summary_zh": "Article URL: https://openface.co/ Comments URL: ht"
+      "published_at": "2026-12-12 18:11 UTC",
+      "summary_zh": "Article URL: https://github.com/openai/math/blob/m"
+    },
+    {
+      "title_zh": "Ask HN: What are your favorite niche books?",
+      "title_en": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
+      "source": "Hacker News",
+      "published_at": "2026-12-12 14:19 UTC",
+      "summary_zh": "In any domain, it could be learning a subject (e.g"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Unpatched critical orjson Python library flaws allow code execution",
-      "title_en": "Unpatched critical orjson Python library flaws allow code execution",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11 17:48 UTC",
-      "summary_zh": "Multiple critical vulnerabilities in orjson, a pop"
+      "title_zh": "Apple Store subscription trial sign-ups",
+      "title_en": "Apple Store subscription trial sign-ups",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "source": "Hacker News",
+      "published_at": "2026-12-12 10:14 UTC",
+      "summary_zh": "Article URL: https://consumerrights.wiki/w/Apple_S"
     },
     {
-      "title_zh": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "title_en": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-11 09:34 UTC",
-      "summary_zh": "F5 Networks warned customers to patch vulnerabilit"
+      "title_zh": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "title_en": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-13 06:31 UTC",
+      "summary_zh": "AWS recently reported that CloudFront delivered si"
     },
     {
-      "title_zh": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "title_en": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "title_zh": "EVE Online data breach exposes players' real-world identities",
+      "title_en": "EVE Online data breach exposes players' real-world identities",
+      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-11 20:16 UTC",
-      "summary_zh": "Irish airline Ryanair has disclosed that a data br"
+      "published_at": "2026-12-12 17:50 UTC",
+      "summary_zh": "Icelandic video game developer Fenris Creations wa"
     }
   ]
 }
