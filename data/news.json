@@ -1,55 +1,37 @@
 {
-  "updated_at": "2026-12-13 19:53:46 (UTC+8)",
+  "updated_at": "2026-12-14 20:41:33 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
-      "title_en": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
-      "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+      "title_en": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+      "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-12 09:30 UTC",
-      "summary_zh": "At November KubeCon, Cloudsmith announced an AI Sk"
+      "published_at": "2026-12-14 09:30 UTC",
+      "summary_zh": "Generating code faster doesn't make it trustworthy"
     },
     {
-      "title_zh": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
-      "title_en": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
-      "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "AI is writing the equivalent of the public internet every 15 days",
+      "title_en": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "Hacker News",
+      "published_at": "2026-12-13 19:06 UTC",
+      "summary_zh": "Article URL: https://www.sid.ai/research/llm-outpu"
+    },
+    {
+      "title_zh": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+      "title_en": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+      "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-12 07:54 UTC",
-      "summary_zh": "AWS has made Elastic Load Balancing for Envoy gene"
+      "published_at": "2026-12-14 09:00 UTC",
+      "summary_zh": "Buoyant, the company behind the Linkerd service me"
     },
     {
-      "title_zh": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "title_en": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-12 15:16 UTC",
-      "summary_zh": "AI agents conducting security assessments of an AW"
-    },
-    {
-      "title_zh": "The abc conjecture [pdf]",
-      "title_en": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "Hacker News",
-      "published_at": "2026-12-12 18:11 UTC",
-      "summary_zh": "Article URL: https://github.com/openai/math/blob/m"
-    },
-    {
-      "title_zh": "Ask HN: What are your favorite niche books?",
-      "title_en": "Ask HN: What are your favorite niche books?",
-      "url": "https://news.ycombinator.com/item?id=50865757",
-      "source": "Hacker News",
-      "published_at": "2026-12-12 14:19 UTC",
-      "summary_zh": "In any domain, it could be learning a subject (e.g"
-    }
-  ],
-  "public_articles": [
-    {
-      "title_zh": "Apple Store subscription trial sign-ups",
-      "title_en": "Apple Store subscription trial sign-ups",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "source": "Hacker News",
-      "published_at": "2026-12-12 10:14 UTC",
-      "summary_zh": "Article URL: https://consumerrights.wiki/w/Apple_S"
+      "title_zh": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+      "title_en": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
+      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-13 15:59 UTC",
+      "summary_zh": "DuckLabs has introduced DuckDB Scales, an extensio"
     },
     {
       "title_zh": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
@@ -58,14 +40,32 @@
       "source": "InfoQ",
       "published_at": "2026-12-13 06:31 UTC",
       "summary_zh": "AWS recently reported that CloudFront delivered si"
+    }
+  ],
+  "public_articles": [
+    {
+      "title_zh": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+      "title_en": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+      "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-14 12:00 UTC",
+      "summary_zh": "Microsoft's November 12-14, 2026, Microsoft 365 ou"
     },
     {
-      "title_zh": "EVE Online data breach exposes players' real-world identities",
-      "title_en": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "title_zh": "Deloitte discloses data breach affecting employee payroll info",
+      "title_en": "Deloitte discloses data breach affecting employee payroll info",
+      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-12 17:50 UTC",
-      "summary_zh": "Icelandic video game developer Fenris Creations wa"
+      "published_at": "2026-12-14 10:40 UTC",
+      "summary_zh": "Accounting and consulting giant Deloitte is notify"
+    },
+    {
+      "title_zh": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "title_en": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "source": "Hacker News",
+      "published_at": "2026-12-14 00:31 UTC",
+      "summary_zh": "Article URL: https://nvd.nist.gov/vuln/detail/cve-"
     }
   ]
 }
