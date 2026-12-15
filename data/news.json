@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 20:41:33 (UTC+8)",
+  "updated_at": "2026-12-16 02:33:03 (UTC+8)",
   "core_articles": [
     {
       "title_zh": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
@@ -10,62 +10,62 @@
       "summary_zh": "Generating code faster doesn't make it trustworthy"
     },
     {
-      "title_zh": "AI is writing the equivalent of the public internet every 15 days",
-      "title_en": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "title_zh": "Cloud security: Credentials can be rotated, but trust can't",
+      "title_en": "Cloud security: Credentials can be rotated, but trust can't",
+      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15 15:01 UTC",
+      "summary_zh": "The HCP Terraform security incident highlights the"
+    },
+    {
+      "title_zh": "Ask HN: How do you deal with AI anxiety?",
+      "title_en": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
       "source": "Hacker News",
-      "published_at": "2026-12-13 19:06 UTC",
-      "summary_zh": "Article URL: https://www.sid.ai/research/llm-outpu"
+      "published_at": "2026-12-14 14:50 UTC",
+      "summary_zh": "The last couple of years have been exhausting for "
     },
     {
-      "title_zh": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
-      "title_en": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
-      "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "title_en": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
+      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-14 09:00 UTC",
-      "summary_zh": "Buoyant, the company behind the Linkerd service me"
+      "published_at": "2026-12-15 10:00 UTC",
+      "summary_zh": "AWS has introduced a fully managed integration bet"
     },
     {
-      "title_zh": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
-      "title_en": "DuckLabs Extends DuckDB across Many Nodes with DuckDB Scales",
-      "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+      "title_en": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-13 15:59 UTC",
-      "summary_zh": "DuckLabs has introduced DuckDB Scales, an extensio"
-    },
-    {
-      "title_zh": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "title_en": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
-      "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-13 06:31 UTC",
-      "summary_zh": "AWS recently reported that CloudFront delivered si"
+      "published_at": "2026-12-14 17:20 UTC",
+      "summary_zh": "AWS has open-sourced the Agent Tokenomics Framewor"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
-      "title_en": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
-      "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-14 12:00 UTC",
-      "summary_zh": "Microsoft's November 12-14, 2026, Microsoft 365 ou"
-    },
-    {
-      "title_zh": "Deloitte discloses data breach affecting employee payroll info",
-      "title_en": "Deloitte discloses data breach affecting employee payroll info",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "title_zh": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "title_en": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-14 10:40 UTC",
-      "summary_zh": "Accounting and consulting giant Deloitte is notify"
+      "published_at": "2026-12-15 08:55 UTC",
+      "summary_zh": "New attacks are using self-spreading malware to sc"
     },
     {
-      "title_zh": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "title_en": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "source": "Hacker News",
-      "published_at": "2026-12-14 00:31 UTC",
-      "summary_zh": "Article URL: https://nvd.nist.gov/vuln/detail/cve-"
+      "title_zh": "Trend Micro discloses data breach after NemesIIS attacks",
+      "title_en": "Trend Micro discloses data breach after NemesIIS attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-15 16:00 UTC",
+      "summary_zh": "Cybersecurity company Trend Micro warns it suffere"
+    },
+    {
+      "title_zh": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "title_en": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-14 19:32 UTC",
+      "summary_zh": "A critical vulnerability in the widely used Python"
     }
   ]
 }
