@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-16 02:33:03 (UTC+8)",
+  "updated_at": "2026-12-16 19:08:35 (UTC+8)",
   "core_articles": [
-    {
-      "title_zh": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
-      "title_en": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
-      "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-14 09:30 UTC",
-      "summary_zh": "Generating code faster doesn't make it trustworthy"
-    },
     {
       "title_zh": "Cloud security: Credentials can be rotated, but trust can't",
       "title_en": "Cloud security: Credentials can be rotated, but trust can't",
@@ -18,12 +10,28 @@
       "summary_zh": "The HCP Terraform security incident highlights the"
     },
     {
-      "title_zh": "Ask HN: How do you deal with AI anxiety?",
-      "title_en": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
+      "title_zh": "Ask HN: How do I stop getting dumber",
+      "title_en": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "Hacker News",
-      "published_at": "2026-12-14 14:50 UTC",
-      "summary_zh": "The last couple of years have been exhausting for "
+      "published_at": "2026-12-15 15:26 UTC",
+      "summary_zh": "I'm a junior dev, and my productivity has gone cra"
+    },
+    {
+      "title_zh": "Go Contributions in the LLM Era",
+      "title_en": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "published_at": "2026-12-15 14:53 UTC",
+      "summary_zh": "Article URL: https://go.dev/blog/llm-era Comments "
+    },
+    {
+      "title_zh": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+      "title_en": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-16 07:00 UTC",
+      "summary_zh": "Cloudflare has shared the engineering work behind "
     },
     {
       "title_zh": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
@@ -32,14 +40,6 @@
       "source": "InfoQ",
       "published_at": "2026-12-15 10:00 UTC",
       "summary_zh": "AWS has introduced a fully managed integration bet"
-    },
-    {
-      "title_zh": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-      "title_en": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-      "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-14 17:20 UTC",
-      "summary_zh": "AWS has open-sourced the Agent Tokenomics Framewor"
     }
   ],
   "public_articles": [
@@ -60,12 +60,12 @@
       "summary_zh": "Cybersecurity company Trend Micro warns it suffere"
     },
     {
-      "title_zh": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "title_en": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "title_zh": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "title_en": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-14 19:32 UTC",
-      "summary_zh": "A critical vulnerability in the widely used Python"
+      "published_at": "2026-12-16 08:29 UTC",
+      "summary_zh": "Ransomware gangs are now actively exploiting a VMw"
     }
   ]
 }
