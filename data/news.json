@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-16 19:08:35 (UTC+8)",
+  "updated_at": "2026-12-17 12:49:04 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Cloud security: Credentials can be rotated, but trust can't",
-      "title_en": "Cloud security: Credentials can be rotated, but trust can't",
-      "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15 15:01 UTC",
-      "summary_zh": "The HCP Terraform security incident highlights the"
-    },
-    {
-      "title_zh": "Ask HN: How do I stop getting dumber",
-      "title_en": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "source": "Hacker News",
-      "published_at": "2026-12-15 15:26 UTC",
-      "summary_zh": "I'm a junior dev, and my productivity has gone cra"
-    },
-    {
-      "title_zh": "Go Contributions in the LLM Era",
-      "title_en": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News",
-      "published_at": "2026-12-15 14:53 UTC",
-      "summary_zh": "Article URL: https://go.dev/blog/llm-era Comments "
-    },
-    {
-      "title_zh": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
-      "title_en": "Scaling Git for Agents: Inside Cloudflare’s 40 Million Repository Architecture",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "title_en": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-16 07:00 UTC",
-      "summary_zh": "Cloudflare has shared the engineering work behind "
+      "published_at": "2026-12-16 14:56 UTC",
+      "summary_zh": "GitHub introduced the open Agent Host Protocol (AH"
     },
     {
-      "title_zh": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-      "title_en": "AWS Previews Aurora PostgreSQL Integration with S3 Tables",
-      "url": "https://www.infoq.com/news/2026/12/postgresql-s3-tables-integration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+      "title_en": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
+      "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-15 10:00 UTC",
-      "summary_zh": "AWS has introduced a fully managed integration bet"
+      "published_at": "2026-12-16 15:38 UTC",
+      "summary_zh": "Zenbu-labs has released Pixel, an open-source tool"
+    },
+    {
+      "title_zh": "Presentation: Reliable Retrieval for Production AI Systems",
+      "title_en": "Presentation: Reliable Retrieval for Production AI Systems",
+      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-16 11:00 UTC",
+      "summary_zh": "Lan Chu explains how to build production-grade ent"
+    },
+    {
+      "title_zh": "Gemini Titanium",
+      "title_en": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Hacker News",
+      "published_at": "2026-12-16 16:03 UTC",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
+    },
+    {
+      "title_zh": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "source": "Hacker News",
+      "published_at": "2026-12-16 15:54 UTC",
+      "summary_zh": "Article URL: https://www.reuters.com/business/goog"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "title_en": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "title_zh": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "title_en": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-15 08:55 UTC",
-      "summary_zh": "New attacks are using self-spreading malware to sc"
+      "published_at": "2026-12-17 01:34 UTC",
+      "summary_zh": "The U.S. Department of Justice (DOJ) is investigat"
     },
     {
-      "title_zh": "Trend Micro discloses data breach after NemesIIS attacks",
-      "title_en": "Trend Micro discloses data breach after NemesIIS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-15 16:00 UTC",
-      "summary_zh": "Cybersecurity company Trend Micro warns it suffere"
+      "title_zh": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "title_en": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "published_at": "2026-12-16 23:44 UTC",
+      "summary_zh": "According to the Canadian Civil Liberties Associat"
     },
     {
-      "title_zh": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "title_en": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "title_zh": "Hostelworld data breach exposes guest bookings, contact details",
+      "title_en": "Hostelworld data breach exposes guest bookings, contact details",
+      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-16 08:29 UTC",
-      "summary_zh": "Ransomware gangs are now actively exploiting a VMw"
+      "published_at": "2026-12-16 21:37 UTC",
+      "summary_zh": "Online booking platform Hostelworld is notifying c"
     }
   ]
 }
