@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-17 12:49:04 (UTC+8)",
+  "updated_at": "2026-12-18 12:07:48 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-      "title_en": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
-      "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-16 14:56 UTC",
-      "summary_zh": "GitHub introduced the open Agent Host Protocol (AH"
-    },
-    {
-      "title_zh": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
-      "title_en": "Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal",
-      "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-16 15:38 UTC",
-      "summary_zh": "Zenbu-labs has released Pixel, an open-source tool"
-    },
-    {
-      "title_zh": "Presentation: Reliable Retrieval for Production AI Systems",
-      "title_en": "Presentation: Reliable Retrieval for Production AI Systems",
-      "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-16 11:00 UTC",
-      "summary_zh": "Lan Chu explains how to build production-grade ent"
-    },
-    {
-      "title_zh": "Gemini Titanium",
-      "title_en": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title_zh": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "title_en": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
       "source": "Hacker News",
-      "published_at": "2026-12-16 16:03 UTC",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
+      "published_at": "2026-12-16 23:02 UTC",
+      "summary_zh": "Hi HN. I'm 80. Over a long life I've been a tailor"
     },
     {
-      "title_zh": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "title_en": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "title_zh": "Human Advantages of Technology Teams in the Age of AI",
+      "title_en": "Human Advantages of Technology Teams in the Age of AI",
+      "url": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-17 11:53 UTC",
+      "summary_zh": "Humans feel dynamics like trust, intention, and be"
+    },
+    {
+      "title_zh": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+      "title_en": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
+      "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-17 06:06 UTC",
+      "summary_zh": "Rust Anything is an open-source harness and MCP se"
+    },
+    {
+      "title_zh": "Goodbye Electron: Native desktop and web on Rune",
+      "title_en": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
       "source": "Hacker News",
-      "published_at": "2026-12-16 15:54 UTC",
-      "summary_zh": "Article URL: https://www.reuters.com/business/goog"
+      "published_at": "2026-12-17 15:01 UTC",
+      "summary_zh": "Article URL: https://opencode.ai/changelog/v2.6.0 "
+    },
+    {
+      "title_zh": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "title_en": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "source": "Hacker News",
+      "published_at": "2026-12-17 14:24 UTC",
+      "summary_zh": "Hey,Long time lurker here.I simply don't know wher"
     }
   ],
   "public_articles": [
