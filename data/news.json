@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-18 12:07:48 (UTC+8)",
+  "updated_at": "2026-12-19 12:01:51 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "title_en": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "source": "Hacker News",
-      "published_at": "2026-12-16 23:02 UTC",
-      "summary_zh": "Hi HN. I'm 80. Over a long life I've been a tailor"
-    },
-    {
-      "title_zh": "Human Advantages of Technology Teams in the Age of AI",
-      "title_en": "Human Advantages of Technology Teams in the Age of AI",
-      "url": "https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Presentation: Use<’lifetimes> For<’what>",
+      "title_en": "Presentation: Use<’lifetimes> For<’what>",
+      "url": "https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-17 11:53 UTC",
-      "summary_zh": "Humans feel dynamics like trust, intention, and be"
+      "published_at": "2026-12-18 11:00 UTC",
+      "summary_zh": "Ethan Brierley shares an origin-based model for ma"
     },
     {
-      "title_zh": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
-      "title_en": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay",
-      "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+      "title_en": "Article: How Large JSON Payloads and Async Fan-Out Created GC Spikes During Performance Testing",
+      "url": "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-17 06:06 UTC",
-      "summary_zh": "Rust Anything is an open-source harness and MCP se"
+      "published_at": "2026-12-18 09:00 UTC",
+      "summary_zh": "During a migration from WebSphere on Java 8 to Tom"
     },
     {
-      "title_zh": "Goodbye Electron: Native desktop and web on Rune",
-      "title_en": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "source": "Hacker News",
-      "published_at": "2026-12-17 15:01 UTC",
-      "summary_zh": "Article URL: https://opencode.ai/changelog/v2.6.0 "
+      "title_zh": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "source": "The Verge",
+      "published_at": "2026-12-18 22:37 UTC",
+      "summary_zh": "Deals where one company acquires both talent and t"
     },
     {
-      "title_zh": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "title_en": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
+      "title_zh": "Gemini Helium",
+      "title_en": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "source": "Hacker News",
-      "published_at": "2026-12-17 14:24 UTC",
-      "summary_zh": "Hey,Long time lurker here.I simply don't know wher"
+      "published_at": "2026-12-18 16:33 UTC",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
+    },
+    {
+      "title_zh": "Ask HN: Should HN have its own /meet page?",
+      "title_en": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "source": "Hacker News",
+      "published_at": "2026-12-18 12:25 UTC",
+      "summary_zh": "meet.hn creator here.With meet.hn trending again ("
     }
   ],
   "public_articles": [
     {
-      "title_zh": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "title_en": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "title_zh": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "title_en": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-17 01:34 UTC",
-      "summary_zh": "The U.S. Department of Justice (DOJ) is investigat"
+      "published_at": "2026-12-18 11:24 UTC",
+      "summary_zh": "Barracuda Networks has released security patches t"
     },
     {
-      "title_zh": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "title_en": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "source": "Hacker News",
-      "published_at": "2026-12-16 23:44 UTC",
-      "summary_zh": "According to the Canadian Civil Liberties Associat"
+      "title_zh": "Side-channel attack could leak 1Password vault data to any site",
+      "title_en": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-18 19:54 UTC",
+      "summary_zh": "A vulnerability in the 1Password browser extension"
     },
     {
-      "title_zh": "Hostelworld data breach exposes guest bookings, contact details",
-      "title_en": "Hostelworld data breach exposes guest bookings, contact details",
-      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "title_zh": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "title_en": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-16 21:37 UTC",
-      "summary_zh": "Online booking platform Hostelworld is notifying c"
+      "published_at": "2026-12-18 09:16 UTC",
+      "summary_zh": "SonicWall warned customers that attackers are targ"
     }
   ]
 }
