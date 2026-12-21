@@ -1,55 +1,21 @@
 {
-  "updated_at": "2026-12-20 11:50:17 (UTC+8)",
+  "updated_at": "2026-12-21 12:12:32 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-      "title_en": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
-      "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-19 10:29 UTC",
-      "summary_zh": "Cloudflare has recently introduced Spend Managemen"
-    },
-    {
-      "title_zh": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "title_en": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge",
-      "published_at": "2026-12-18 22:37 UTC",
-      "summary_zh": "Deals where one company acquires both talent and t"
-    },
-    {
-      "title_zh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
+      "title_zh": "Show HN: A web browser for going down rabbit holes",
+      "title_en": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
       "source": "Hacker News",
-      "published_at": "2026-12-19 18:29 UTC",
-      "summary_zh": "I'm a postdoc and work in biomedical research. Our"
+      "published_at": "2026-12-20 09:50 UTC",
+      "summary_zh": "Hey HN! I'm John, the solo dev behind Canvas Brows"
     },
     {
-      "title_zh": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "title_en": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "title_zh": "3FS: High Performance Distributed Filesystem",
+      "title_en": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
       "source": "Hacker News",
-      "published_at": "2026-12-19 01:31 UTC",
-      "summary_zh": "Article URL: https://weirdware.io/aurora/cyberpunk"
-    },
-    {
-      "title_zh": "Gemini Helium",
-      "title_en": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "source": "Hacker News",
-      "published_at": "2026-12-18 16:33 UTC",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
-    }
-  ],
-  "public_articles": [
-    {
-      "title_zh": "Side-channel attack could leak 1Password vault data to any site",
-      "title_en": "Side-channel attack could leak 1Password vault data to any site",
-      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-18 19:54 UTC",
-      "summary_zh": "A vulnerability in the 1Password browser extension"
+      "published_at": "2026-12-20 18:22 UTC",
+      "summary_zh": "Article URL: https://github.com/deepseek-ai/3fs Co"
     },
     {
       "title_zh": "Tell HN: LinkedIn is resorting to fraud to sell premium",
@@ -60,12 +26,46 @@
       "summary_zh": "I offer \"services\" - a feature offered by LinkedIn"
     },
     {
-      "title_zh": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "title_en": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "url": "https://news.ycombinator.com/item?id=50962809",
+      "title_zh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
       "source": "Hacker News",
-      "published_at": "2026-12-19 08:04 UTC",
-      "summary_zh": "I transferred a domain I have owned for many years"
+      "published_at": "2026-12-19 18:29 UTC",
+      "summary_zh": "I'm a postdoc and work in biomedical research. Our"
+    },
+    {
+      "title_zh": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "published_at": "2026-12-21 02:03 UTC",
+      "summary_zh": "Months after OpenAI revamped security controls on "
+    }
+  ],
+  "public_articles": [
+    {
+      "title_zh": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "title_en": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21 03:53 UTC",
+      "summary_zh": "A critical Keycloak authentication bypass vulnerab"
+    },
+    {
+      "title_zh": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "title_en": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-20 15:26 UTC",
+      "summary_zh": "A hacker has been sentenced to 100 months in priso"
+    },
+    {
+      "title_zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "title_en": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "source": "Hacker News",
+      "published_at": "2026-12-20 10:44 UTC",
+      "summary_zh": "Article URL: https://apnews.com/article/forever-ch"
     }
   ]
 }
