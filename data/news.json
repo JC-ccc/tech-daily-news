@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-21 12:12:32 (UTC+8)",
+  "updated_at": "2026-12-22 13:43:17 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Show HN: A web browser for going down rabbit holes",
-      "title_en": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "source": "Hacker News",
-      "published_at": "2026-12-20 09:50 UTC",
-      "summary_zh": "Hey HN! I'm John, the solo dev behind Canvas Brows"
-    },
-    {
-      "title_zh": "3FS: High Performance Distributed Filesystem",
-      "title_en": "3FS: High Performance Distributed Filesystem",
-      "url": "https://github.com/deepseek-ai/3fs",
-      "source": "Hacker News",
-      "published_at": "2026-12-20 18:22 UTC",
-      "summary_zh": "Article URL: https://github.com/deepseek-ai/3fs Co"
-    },
-    {
-      "title_zh": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "title_en": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-      "url": "https://news.ycombinator.com/item?id=50968901",
-      "source": "Hacker News",
-      "published_at": "2026-12-19 19:18 UTC",
-      "summary_zh": "I offer \"services\" - a feature offered by LinkedIn"
-    },
-    {
-      "title_zh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "source": "Hacker News",
-      "published_at": "2026-12-19 18:29 UTC",
-      "summary_zh": "I'm a postdoc and work in biomedical research. Our"
-    },
-    {
-      "title_zh": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "title_en": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "title_zh": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "title_en": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
       "source": "The Verge",
-      "published_at": "2026-12-21 02:03 UTC",
-      "summary_zh": "Months after OpenAI revamped security controls on "
+      "published_at": "2026-12-21 21:42 UTC",
+      "summary_zh": "With the new Linux 7.4 kernel update this week, so"
+    },
+    {
+      "title_zh": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+      "title_en": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+      "url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-21 11:00 UTC",
+      "summary_zh": "In this episode, Mandeep Singh explores the evolvi"
+    },
+    {
+      "title_zh": "Upload your agent logs to accelerate open-source LLM research",
+      "title_en": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "published_at": "2026-12-21 19:52 UTC",
+      "summary_zh": "See also https://www.jonat.li/writing/share-your-t"
+    },
+    {
+      "title_zh": "Unexpected goal drift during use of an internal model",
+      "title_en": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "source": "Hacker News",
+      "published_at": "2026-12-20 23:00 UTC",
+      "summary_zh": "https://www.reuters.com/business/openai-halts-ai-e"
+    },
+    {
+      "title_zh": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+      "title_en": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
+      "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-21 14:36 UTC",
+      "summary_zh": "Pinterest has rebuilt Guardian, its real-time abus"
     }
   ],
   "public_articles": [
@@ -52,20 +52,20 @@
       "summary_zh": "A critical Keycloak authentication bypass vulnerab"
     },
     {
-      "title_zh": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "title_en": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-      "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "title_zh": "LastPass warns of new phishing attacks targeting master passwords",
+      "title_en": "LastPass warns of new phishing attacks targeting master passwords",
+      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-20 15:26 UTC",
-      "summary_zh": "A hacker has been sentenced to 100 months in priso"
+      "published_at": "2026-12-21 16:01 UTC",
+      "summary_zh": "LastPass is warning users about a phishing campaig"
     },
     {
-      "title_zh": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "title_en": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-      "source": "Hacker News",
-      "published_at": "2026-12-20 10:44 UTC",
-      "summary_zh": "Article URL: https://apnews.com/article/forever-ch"
+      "title_zh": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "title_en": "Coinbase discloses vendor data breach exposing KYC verification info",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-21 15:26 UTC",
+      "summary_zh": "Coinbase, one of the world's largest cryptocurrenc"
     }
   ]
 }
