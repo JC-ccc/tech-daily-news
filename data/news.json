@@ -1,21 +1,37 @@
 {
-  "updated_at": "2026-12-22 13:43:17 (UTC+8)",
+  "updated_at": "2026-12-23 12:56:40 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "title_en": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "title_zh": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "source": "The Verge",
-      "published_at": "2026-12-21 21:42 UTC",
-      "summary_zh": "With the new Linux 7.4 kernel update this week, so"
+      "published_at": "2026-12-22 13:27 UTC",
+      "summary_zh": "Google has acknowledged that AI search features ar"
     },
     {
-      "title_zh": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
-      "title_en": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
-      "url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-21 11:00 UTC",
-      "summary_zh": "In this episode, Mandeep Singh explores the evolvi"
+      "title_zh": "I do not consent to be governed by AI corporations",
+      "title_en": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "source": "Hacker News",
+      "published_at": "2026-12-22 19:28 UTC",
+      "summary_zh": "Article URL: https://humanparadox.org/i-do-not-con"
+    },
+    {
+      "title_zh": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "title_en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "published_at": "2026-12-22 09:36 UTC",
+      "summary_zh": "Just to filter AI-related discussions off and go b"
+    },
+    {
+      "title_zh": "Ask HN: Where did you move to from Claude Code",
+      "title_en": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "published_at": "2026-12-22 07:21 UTC",
+      "summary_zh": "For the past year I’ve been paying Anthropic for a"
     },
     {
       "title_zh": "Upload your agent logs to accelerate open-source LLM research",
@@ -24,48 +40,32 @@
       "source": "Hacker News",
       "published_at": "2026-12-21 19:52 UTC",
       "summary_zh": "See also https://www.jonat.li/writing/share-your-t"
-    },
-    {
-      "title_zh": "Unexpected goal drift during use of an internal model",
-      "title_en": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "source": "Hacker News",
-      "published_at": "2026-12-20 23:00 UTC",
-      "summary_zh": "https://www.reuters.com/business/openai-halts-ai-e"
-    },
-    {
-      "title_zh": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
-      "title_en": "Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns",
-      "url": "https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-21 14:36 UTC",
-      "summary_zh": "Pinterest has rebuilt Guardian, its real-time abus"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "title_en": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "title_zh": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "title_en": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-21 03:53 UTC",
-      "summary_zh": "A critical Keycloak authentication bypass vulnerab"
+      "published_at": "2026-12-22 10:05 UTC",
+      "summary_zh": "Apple has released security updates to fix a high-"
     },
     {
-      "title_zh": "LastPass warns of new phishing attacks targeting master passwords",
-      "title_en": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "title_zh": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "title_en": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-21 16:01 UTC",
-      "summary_zh": "LastPass is warning users about a phishing campaig"
+      "published_at": "2026-12-22 11:11 UTC",
+      "summary_zh": "Ivanti suspended all IT Service Management (ITSM) "
     },
     {
-      "title_zh": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "title_en": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-21 15:26 UTC",
-      "summary_zh": "Coinbase, one of the world's largest cryptocurrenc"
+      "title_zh": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "title_en": "Xbox service is ‘back to normal’ after this morning’s outage",
+      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+      "source": "The Verge",
+      "published_at": "2026-12-22 19:33 UTC",
+      "summary_zh": "Xbox Live experienced a \"major\" outage that left p"
     }
   ]
 }
