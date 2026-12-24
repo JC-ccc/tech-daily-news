@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-23 12:56:40 (UTC+8)",
+  "updated_at": "2026-12-24 13:01:49 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "title_en": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "source": "The Verge",
-      "published_at": "2026-12-22 13:27 UTC",
-      "summary_zh": "Google has acknowledged that AI search features ar"
+      "title_zh": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "published_at": "2026-12-23 00:28 UTC",
+      "summary_zh": "On December 8, the page said:> What sets us apart "
     },
     {
-      "title_zh": "I do not consent to be governed by AI corporations",
-      "title_en": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "source": "Hacker News",
-      "published_at": "2026-12-22 19:28 UTC",
-      "summary_zh": "Article URL: https://humanparadox.org/i-do-not-con"
+      "title_zh": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "title_en": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
+      "url": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-23 21:00 UTC",
+      "summary_zh": "Created by the team behind the popular Expo framew"
     },
     {
-      "title_zh": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "title_en": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
+      "title_zh": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "title_en": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
       "source": "Hacker News",
-      "published_at": "2026-12-22 09:36 UTC",
-      "summary_zh": "Just to filter AI-related discussions off and go b"
+      "published_at": "2026-12-23 19:26 UTC",
+      "summary_zh": "Today I have been doing a fun, Christmas-themed mi"
     },
     {
-      "title_zh": "Ask HN: Where did you move to from Claude Code",
-      "title_en": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
+      "title_zh": "Tell HN: Claude is stopping my everything",
+      "title_en": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
       "source": "Hacker News",
-      "published_at": "2026-12-22 07:21 UTC",
-      "summary_zh": "For the past year I’ve been paying Anthropic for a"
+      "published_at": "2026-12-23 08:07 UTC",
+      "summary_zh": "Claude has gotten out of control. I too am quittin"
     },
     {
-      "title_zh": "Upload your agent logs to accelerate open-source LLM research",
-      "title_en": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
+      "title_zh": "Google got Gemini back to the frontier",
+      "title_en": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
-      "published_at": "2026-12-21 19:52 UTC",
-      "summary_zh": "See also https://www.jonat.li/writing/share-your-t"
+      "published_at": "2026-12-22 19:47 UTC",
+      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "title_en": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "title_zh": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "title_en": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-22 10:05 UTC",
-      "summary_zh": "Apple has released security updates to fix a high-"
+      "published_at": "2026-12-23 09:34 UTC",
+      "summary_zh": "ServiceNow warned customers to patch a critical-se"
     },
     {
-      "title_zh": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "title_en": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-22 11:11 UTC",
-      "summary_zh": "Ivanti suspended all IT Service Management (ITSM) "
+      "title_zh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "published_at": "2026-12-23 08:57 UTC",
+      "summary_zh": "I suspect that within a decade or two, AI could ve"
     },
     {
-      "title_zh": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "title_en": "Xbox service is ‘back to normal’ after this morning’s outage",
-      "url": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
-      "source": "The Verge",
-      "published_at": "2026-12-22 19:33 UTC",
-      "summary_zh": "Xbox Live experienced a \"major\" outage that left p"
+      "title_zh": "W3C resets all account passwords after hackers breach its systems",
+      "title_en": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-23 18:33 UTC",
+      "summary_zh": "The World Wide Web Consortium (W3C) disclosed a se"
     }
   ]
 }
