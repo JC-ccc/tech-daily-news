@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-24 13:01:49 (UTC+8)",
+  "updated_at": "2026-12-25 12:50:08 (UTC+8)",
   "core_articles": [
-    {
-      "title_zh": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "title_en": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "published_at": "2026-12-23 00:28 UTC",
-      "summary_zh": "On December 8, the page said:> What sets us apart "
-    },
     {
       "title_zh": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
       "title_en": "Exact: an AI-Native Language and Framework to Build Native Cross-Platform Apps",
@@ -16,6 +8,14 @@
       "source": "InfoQ",
       "published_at": "2026-12-23 21:00 UTC",
       "summary_zh": "Created by the team behind the popular Expo framew"
+    },
+    {
+      "title_zh": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "title_en": "Article: InfoQ Software Architecture and Design Trends Report - 2026",
+      "url": "https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-24 11:00 UTC",
+      "summary_zh": "InfoQ's 2026 Architecture and Design Trends Report"
     },
     {
       "title_zh": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
@@ -26,46 +26,46 @@
       "summary_zh": "Today I have been doing a fun, Christmas-themed mi"
     },
     {
-      "title_zh": "Tell HN: Claude is stopping my everything",
-      "title_en": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
+      "title_zh": "Open-source AI backers are organizing for a Washington fight",
+      "title_en": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "source": "Hacker News",
-      "published_at": "2026-12-23 08:07 UTC",
-      "summary_zh": "Claude has gotten out of control. I too am quittin"
+      "published_at": "2026-12-23 19:17 UTC",
+      "summary_zh": "Article URL: https://www.semafor.com/article/12/23"
     },
     {
-      "title_zh": "Google got Gemini back to the frontier",
-      "title_en": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "source": "Hacker News",
-      "published_at": "2026-12-22 19:47 UTC",
-      "summary_zh": "Article URL: https://blog.google/innovation-and-ai"
+      "title_zh": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "title_en": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-24 21:00 UTC",
+      "summary_zh": "OpenFrogNano-4B is an open-source, 4-billion-param"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "title_en": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "title_zh": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "title_en": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-23 09:34 UTC",
-      "summary_zh": "ServiceNow warned customers to patch a critical-se"
+      "published_at": "2026-12-24 13:02 UTC",
+      "summary_zh": "Printing software company PaperCut is warning that"
     },
     {
-      "title_zh": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "title_en": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "Hacker News",
-      "published_at": "2026-12-23 08:57 UTC",
-      "summary_zh": "I suspect that within a decade or two, AI could ve"
+      "title_zh": "MongoDB warns of critical flaw enabling admin password resets",
+      "title_en": "MongoDB warns of critical flaw enabling admin password resets",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-24 09:49 UTC",
+      "summary_zh": "MongoDB warned of a critical Ops Manager vulnerabi"
     },
     {
-      "title_zh": "W3C resets all account passwords after hackers breach its systems",
-      "title_en": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-23 18:33 UTC",
-      "summary_zh": "The World Wide Web Consortium (W3C) disclosed a se"
+      "title_zh": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+      "title_en": "HashiCorp Connects Terraform and IBM Concert to Turn Infrastructure Risk Insights into Action",
+      "url": "https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-24 12:00 UTC",
+      "summary_zh": "HashiCorp and IBM are looking to close a persisten"
     }
   ]
 }
