@@ -1,71 +1,71 @@
 {
-  "updated_at": "2026-12-26 12:46:14 (UTC+8)",
+  "updated_at": "2026-12-27 12:34:02 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "title_en": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-      "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "title_en": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-25 06:06 UTC",
-      "summary_zh": "Hardwood 1.1, a JVM library for Apache Parquet, ad"
+      "published_at": "2026-12-26 10:00 UTC",
+      "summary_zh": "Cloudflare open-sourced Infire, a Rust-based LLM i"
     },
     {
-      "title_zh": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-      "title_en": "AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL",
-      "url": "https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-25 07:09 UTC",
-      "summary_zh": "AWS recently introduced Database Cluster Groups in"
+      "title_zh": "Ask HN: What is with the whole stop reading code posts?",
+      "title_en": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "Hacker News",
+      "published_at": "2026-12-26 16:42 UTC",
+      "summary_zh": "TLDR; Code is the most precise behavior specificat"
     },
     {
-      "title_zh": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
-      "title_en": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL Outperforming its Qwen3.5-4 Foundation",
-      "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-24 21:00 UTC",
-      "summary_zh": "OpenFrogNano-4B is an open-source, 4-billion-param"
+      "title_zh": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "title_en": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "Hacker News",
+      "published_at": "2026-12-26 15:20 UTC",
+      "summary_zh": "Article URL: https://futurism.com/artificial-intel"
     },
     {
-      "title_zh": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "title_en": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-25 15:21 UTC",
-      "summary_zh": "Google security researchers discovered a backdoor "
+      "title_zh": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "title_en": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "url": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "published_at": "2026-12-25 20:26 UTC",
+      "summary_zh": "Article URL: https://github.com/daedlock/hyperbox "
     },
     {
-      "title_zh": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "title_en": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "title_zh": "One company says Congress just gave it a green light for deep-sea mining",
+      "title_en": "One company says Congress just gave it a green light for deep-sea mining",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
       "source": "The Verge",
-      "published_at": "2026-12-25 13:00 UTC",
-      "summary_zh": "I was tapping idly through Instagram stories earli"
+      "published_at": "2026-12-26 13:00 UTC",
+      "summary_zh": "The Trump administration just certified one compan"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Singapore healthcare data breach impacts 1.1 million people",
-      "title_en": "Singapore healthcare data breach impacts 1.1 million people",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "title_zh": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "title_en": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-24 20:35 UTC",
-      "summary_zh": "Singapore's NHG Health has disclosed a data breach"
+      "published_at": "2026-12-26 15:32 UTC",
+      "summary_zh": "Cryptocurrency exchange Coinbase has confirmed tha"
     },
     {
-      "title_zh": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "title_en": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "published_at": "2026-12-25 15:34 UTC",
-      "summary_zh": "Just read through Anthropic’s privacy policyhttps:"
+      "title_zh": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "title_en": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-26 20:19 UTC",
+      "summary_zh": "At QCon AI New York 2026, Netflix's Rajat Shah and"
     },
     {
-      "title_zh": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "title_en": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "url": "https://yle.fi/a/74-20264001",
-      "source": "Hacker News",
-      "published_at": "2026-12-25 11:44 UTC",
-      "summary_zh": "Article URL: https://yle.fi/a/74-20264001 Comments"
+      "title_zh": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "title_en": "Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%",
+      "url": "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-26 07:07 UTC",
+      "summary_zh": "Cloudflare's 2026 Radar Year in Review reports tha"
     }
   ]
 }
