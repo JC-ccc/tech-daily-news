@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-28 12:57:44 (UTC+8)",
+  "updated_at": "2026-12-29 14:03:43 (UTC+8)",
   "core_articles": [
-    {
-      "title_zh": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-      "title_en": "Bend 2: A New Fast Language for LLMs With Lean-Like Proofs That Compiles Seamlessly to CPUs and GPUs",
-      "url": "https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-27 11:18 UTC",
-      "summary_zh": "Victor Taelin, a functional programming researcher"
-    },
     {
       "title_zh": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
       "title_en": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
@@ -18,54 +10,62 @@
       "summary_zh": "Google has expanded the Android CLI and the Androi"
     },
     {
-      "title_zh": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "title_en": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
+      "title_en": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "source": "Hacker News",
-      "published_at": "2026-12-27 13:29 UTC",
-      "summary_zh": "Article URL: https://epoch.ai/data-insights/nvidia"
+      "published_at": "2026-12-28 20:16 UTC",
+      "summary_zh": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04"
     },
     {
-      "title_zh": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "title_en": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-      "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "I'm Exhausted",
+      "title_en": "I'm Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "source": "Hacker News",
+      "published_at": "2026-12-28 07:38 UTC",
+      "summary_zh": "I'll most likely end this post by blaming everythi"
+    },
+    {
+      "title_zh": "2026 was the year that AI changed security forever",
+      "title_en": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "published_at": "2026-12-28 13:00 UTC",
+      "summary_zh": "The good, the bad, and the hype of AI's role in to"
+    },
+    {
+      "title_zh": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "title_en": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
+      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-26 20:19 UTC",
-      "summary_zh": "At QCon AI New York 2026, Netflix's Rajat Shah and"
-    },
-    {
-      "title_zh": "M4 Max on Linux: up to 2.8× the battery life",
-      "title_en": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "source": "Hacker News",
-      "published_at": "2026-12-28 00:56 UTC",
-      "summary_zh": "Article URL: https://axxzywastaken.github.io/auror"
+      "published_at": "2026-12-28 19:00 UTC",
+      "summary_zh": "This week's Java roundup for December 21st, 2026, "
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Vodafone data breach exposes banking details of some UK customers",
-      "title_en": "Vodafone data breach exposes banking details of some UK customers",
-      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "title_zh": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "title_en": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-27 16:40 UTC",
-      "summary_zh": "Vodafone has confirmed a data breach affecting few"
+      "published_at": "2026-12-28 19:59 UTC",
+      "summary_zh": "Hackers are exploiting a critical vulnerability in"
     },
     {
-      "title_zh": "Rogers warns of data breach impacting internet and TV customers",
-      "title_en": "Rogers warns of data breach impacting internet and TV customers",
-      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "title_zh": "Blackboard confirms security breach behind global LMS outage",
+      "title_en": "Blackboard confirms security breach behind global LMS outage",
+      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-27 15:37 UTC",
-      "summary_zh": "Canadian telecommunications giant Rogers Communica"
+      "published_at": "2026-12-28 21:37 UTC",
+      "summary_zh": "Blackboard has confirmed that it took its Learning"
     },
     {
-      "title_zh": "Pulling up the ladder, locking down the future",
-      "title_en": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "source": "Hacker News",
-      "published_at": "2026-12-27 15:02 UTC",
-      "summary_zh": "Article URL: https://joshstrange.com/2026/12/27/pu"
+      "title_zh": "Mistral AI discloses breach, asks users to rotate credentials",
+      "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-28 15:45 UTC",
+      "summary_zh": "Paris-based artificial intelligence (AI) company M"
     }
   ]
 }
