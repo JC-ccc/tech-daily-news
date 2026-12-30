@@ -1,13 +1,29 @@
 {
-  "updated_at": "2026-12-29 14:03:43 (UTC+8)",
+  "updated_at": "2026-12-30 13:08:40 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-      "title_en": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
-      "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-27 19:00 UTC",
-      "summary_zh": "Google has expanded the Android CLI and the Androi"
+      "title_zh": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "title_en": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-29 15:00 UTC",
+      "summary_zh": "Google has disclosed a cybersecurity incident wher"
+    },
+    {
+      "title_zh": "Unauthorized exfiltration from a testing environment",
+      "title_en": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "published_at": "2026-12-29 14:16 UTC",
+      "summary_zh": "https://www.theguardian.com/technology/2026/dec/29"
+    },
+    {
+      "title_zh": "Every \"rogue AI\" incident was prompted to go rogue",
+      "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "source": "Hacker News",
+      "published_at": "2026-12-29 04:13 UTC",
+      "summary_zh": "Article URL: https://emeraldbook.org/news/dec-2526"
     },
     {
       "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
@@ -16,22 +32,6 @@
       "source": "Hacker News",
       "published_at": "2026-12-28 20:16 UTC",
       "summary_zh": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04"
-    },
-    {
-      "title_zh": "I'm Exhausted",
-      "title_en": "I'm Exhausted",
-      "url": "https://news.ycombinator.com/item?id=51083345",
-      "source": "Hacker News",
-      "published_at": "2026-12-28 07:38 UTC",
-      "summary_zh": "I'll most likely end this post by blaming everythi"
-    },
-    {
-      "title_zh": "2026 was the year that AI changed security forever",
-      "title_en": "2026 was the year that AI changed security forever",
-      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-      "source": "Ars Technica",
-      "published_at": "2026-12-28 13:00 UTC",
-      "summary_zh": "The good, the bad, and the hype of AI's role in to"
     },
     {
       "title_zh": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
@@ -52,20 +52,20 @@
       "summary_zh": "Hackers are exploiting a critical vulnerability in"
     },
     {
-      "title_zh": "Blackboard confirms security breach behind global LMS outage",
-      "title_en": "Blackboard confirms security breach behind global LMS outage",
-      "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "title_zh": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "title_en": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-28 21:37 UTC",
-      "summary_zh": "Blackboard has confirmed that it took its Learning"
+      "published_at": "2026-12-29 19:17 UTC",
+      "summary_zh": "A critical vulnerability (CVE-2026-81735) in UI-TA"
     },
     {
-      "title_zh": "Mistral AI discloses breach, asks users to rotate credentials",
-      "title_en": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title_zh": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "title_en": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-28 15:45 UTC",
-      "summary_zh": "Paris-based artificial intelligence (AI) company M"
+      "published_at": "2026-12-29 20:36 UTC",
+      "summary_zh": "PaperCut has released emergency security updates f"
     }
   ]
 }
