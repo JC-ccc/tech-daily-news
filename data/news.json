@@ -1,56 +1,48 @@
 {
-  "updated_at": "2026-12-30 13:08:40 (UTC+8)",
+  "updated_at": "2026-12-31 13:12:21 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "title_en": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-29 15:00 UTC",
-      "summary_zh": "Google has disclosed a cybersecurity incident wher"
-    },
-    {
-      "title_zh": "Unauthorized exfiltration from a testing environment",
-      "title_en": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News",
-      "published_at": "2026-12-29 14:16 UTC",
-      "summary_zh": "https://www.theguardian.com/technology/2026/dec/29"
-    },
-    {
-      "title_zh": "Every \"rogue AI\" incident was prompted to go rogue",
-      "title_en": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "source": "Hacker News",
-      "published_at": "2026-12-29 04:13 UTC",
-      "summary_zh": "Article URL: https://emeraldbook.org/news/dec-2526"
-    },
-    {
-      "title_zh": "Linux man-pages are no longer maintained due to lack of funding",
-      "title_en": "Linux man-pages are no longer maintained due to lack of funding",
-      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "published_at": "2026-12-28 20:16 UTC",
-      "summary_zh": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04"
-    },
-    {
-      "title_zh": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "title_en": "Java News Roundup: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey",
-      "url": "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "title_en": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
+      "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-28 19:00 UTC",
-      "summary_zh": "This week's Java roundup for December 21st, 2026, "
+      "published_at": "2026-12-30 11:00 UTC",
+      "summary_zh": "Giannis Polyzos and Anton Borisov explore Apache F"
+    },
+    {
+      "title_zh": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "title_en": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30 22:47 UTC",
+      "summary_zh": "The US government is warning that mathematical dis"
+    },
+    {
+      "title_zh": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "published_at": "2026-12-30 13:00 UTC",
+      "summary_zh": "Neoclouds, the companies that buy Nvidia chips and"
+    },
+    {
+      "title_zh": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "title_en": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30 15:26 UTC",
+      "summary_zh": "An attacker using variants of the SynkLoader malwa"
+    },
+    {
+      "title_zh": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "title_en": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-30 12:51 UTC",
+      "summary_zh": "A 26-year-old local privilege escalation flaw in t"
     }
   ],
   "public_articles": [
-    {
-      "title_zh": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "title_en": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-28 19:59 UTC",
-      "summary_zh": "Hackers are exploiting a critical vulnerability in"
-    },
     {
       "title_zh": "Hackers exploit critical RCE flaw in ByteDance AI agent",
       "title_en": "Hackers exploit critical RCE flaw in ByteDance AI agent",
@@ -66,6 +58,14 @@
       "source": "BleepingComputer",
       "published_at": "2026-12-29 20:36 UTC",
       "summary_zh": "PaperCut has released emergency security updates f"
+    },
+    {
+      "title_zh": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "title_en": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-30 17:00 UTC",
+      "summary_zh": "Uber completed a three-year migration of its 750 p"
     }
   ]
 }
