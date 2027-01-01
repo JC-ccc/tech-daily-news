@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31 13:12:21 (UTC+8)",
+  "updated_at": "2027-01-01 13:36:38 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
-      "title_en": "Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution",
-      "url": "https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "title_zh": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+      "title_en": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
+      "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
       "source": "InfoQ",
-      "published_at": "2026-12-30 11:00 UTC",
-      "summary_zh": "Giannis Polyzos and Anton Borisov explore Apache F"
+      "published_at": "2026-12-31 07:07 UTC",
+      "summary_zh": "Symantec reported \"Mooncrack,\" a campaign against "
     },
     {
       "title_zh": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -18,54 +18,54 @@
       "summary_zh": "The US government is warning that mathematical dis"
     },
     {
-      "title_zh": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "published_at": "2026-12-30 13:00 UTC",
-      "summary_zh": "Neoclouds, the companies that buy Nvidia chips and"
+      "title_zh": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "title_en": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
+      "url": "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-31 19:52 UTC",
+      "summary_zh": "DBTrail has added PostgreSQL support to its open s"
     },
     {
-      "title_zh": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "title_en": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-30 15:26 UTC",
-      "summary_zh": "An attacker using variants of the SynkLoader malwa"
+      "title_zh": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "title_en": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-31 15:00 UTC",
+      "summary_zh": "Google and the Harbor project released version 2.0"
     },
     {
-      "title_zh": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "title_en": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-30 12:51 UTC",
-      "summary_zh": "A 26-year-old local privilege escalation flaw in t"
+      "title_zh": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "title_en": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+      "source": "InfoQ",
+      "published_at": "2026-12-31 12:00 UTC",
+      "summary_zh": "TestMu AI has introduced TestMu Embody, a hosted a"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "title_en": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "title_zh": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "title_en": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-29 19:17 UTC",
-      "summary_zh": "A critical vulnerability (CVE-2026-81735) in UI-TA"
+      "published_at": "2026-12-31 16:14 UTC",
+      "summary_zh": "Anthropic has confirmed that it was targeted in un"
     },
     {
-      "title_zh": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "title_en": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "title_zh": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "title_en": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-29 20:36 UTC",
-      "summary_zh": "PaperCut has released emergency security updates f"
+      "published_at": "2026-12-31 15:49 UTC",
+      "summary_zh": "Nearly 9 million email addresses from Vail Resorts"
     },
     {
-      "title_zh": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
-      "title_en": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
-      "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-30 17:00 UTC",
-      "summary_zh": "Uber completed a three-year migration of its 750 p"
+      "title_zh": "Zoho confirms data breach after hackers compromise employee accounts",
+      "title_en": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31 14:45 UTC",
+      "summary_zh": "Zoho has disclosed a data breach after hackers com"
     }
   ]
 }
