@@ -1,21 +1,29 @@
 {
-  "updated_at": "2027-01-01 13:36:38 (UTC+8)",
+  "updated_at": "2027-01-02 12:59:40 (UTC+8)",
   "core_articles": [
     {
-      "title_zh": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
-      "title_en": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign against LiteLLM Gateways and MCP Servers",
-      "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-31 07:07 UTC",
-      "summary_zh": "Symantec reported \"Mooncrack,\" a campaign against "
+      "title_zh": "Tell HN: Travis CI shutting down by July 2027",
+      "title_en": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "published_at": "2027-01-01 18:48 UTC",
+      "summary_zh": "I've been using Travis CI for a while now. Yesterd"
     },
     {
-      "title_zh": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "title_en": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-30 22:47 UTC",
-      "summary_zh": "The US government is warning that mathematical dis"
+      "title_zh": "The frustrations of Show HN in the AI age",
+      "title_en": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "source": "Hacker News",
+      "published_at": "2027-01-01 15:42 UTC",
+      "summary_zh": "Article URL: https://timjansen.id/p/feed/post/21 C"
+    },
+    {
+      "title_zh": "Ask HN: What career will you switch to when AI replaces developers?",
+      "title_en": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "Hacker News",
+      "published_at": "2027-01-01 13:04 UTC",
+      "summary_zh": "Last time I posted this, 11 months ago: https://ne"
     },
     {
       "title_zh": "DBTrail Uses DuckDB and Parquet for PostgreSQL Analytics",
@@ -26,46 +34,38 @@
       "summary_zh": "DBTrail has added PostgreSQL support to its open s"
     },
     {
-      "title_zh": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "title_en": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
-      "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-31 15:00 UTC",
-      "summary_zh": "Google and the Harbor project released version 2.0"
-    },
-    {
-      "title_zh": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-      "title_en": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
-      "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
-      "source": "InfoQ",
-      "published_at": "2026-12-31 12:00 UTC",
-      "summary_zh": "TestMu AI has introduced TestMu Embody, a hosted a"
+      "title_zh": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "title_en": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer",
+      "published_at": "2026-12-31 20:56 UTC",
+      "summary_zh": "Virginia Governor Abigail Spanberger declared a st"
     }
   ],
   "public_articles": [
     {
-      "title_zh": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "title_en": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-31 16:14 UTC",
-      "summary_zh": "Anthropic has confirmed that it was targeted in un"
+      "title_zh": "Ask HN: What tools are you using to avoid AI lock in?",
+      "title_en": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "Hacker News",
+      "published_at": "2027-01-01 14:12 UTC",
+      "summary_zh": "If 2026 has taught us anything, it's that AI codin"
     },
     {
-      "title_zh": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "title_en": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "source": "BleepingComputer",
-      "published_at": "2026-12-31 15:49 UTC",
-      "summary_zh": "Nearly 9 million email addresses from Vail Resorts"
+      "title_zh": "Ask HN: Good alternatives to Claude?",
+      "title_en": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "published_at": "2026-12-31 22:05 UTC",
+      "summary_zh": "OK, after recent events, I guess I'm going to deCl"
     },
     {
-      "title_zh": "Zoho confirms data breach after hackers compromise employee accounts",
-      "title_en": "Zoho confirms data breach after hackers compromise employee accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "title_zh": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "title_en": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
       "source": "BleepingComputer",
-      "published_at": "2026-12-31 14:45 UTC",
-      "summary_zh": "Zoho has disclosed a data breach after hackers com"
+      "published_at": "2027-01-01 13:31 UTC",
+      "summary_zh": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being"
     }
   ]
 }
